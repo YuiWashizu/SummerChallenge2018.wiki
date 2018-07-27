@@ -5,4 +5,7 @@
    gcc,g++,emacs,vim<br>
   <br>
 * これからインストールするソフト<br>
-   ROOT,pyserial,pip,minicom,screen<br>
+   
+  <br>
+* インストールしたソフト<br>
+   ROOT,pip,pip3,pyserial,minicom,screen<br>
