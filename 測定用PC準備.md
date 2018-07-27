@@ -9,3 +9,5 @@
   <br>
 * インストールしたソフト<br>
    ROOT,pip,pip3,pyserial,minicom,screen<br>
+  <br>
+* まだEASIROCとの接続関連の動作確認を行っていない
