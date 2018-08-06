@@ -1,14 +1,33 @@
-EASIROCで測定を行うときに必要となる操作
+# EASIROCで測定を行うときに必要となる操作
 
-* EASIROC/easiroc/easiroc 192.168.10.102 3　でEASIROCモジュールへのアクセスが可能になる
-* input ===>
-** 1 → EASIROC測定後でもオシロスコープで波形を見ることができる.
-** 2 → どのチャンネルを出力するか（今回は30chのみなので、関係ないかも）
-** 5 → 接続を切る
-** 6 → 測定開始（）
+## EASIROCモジュールへのアクセス
+`EASIROC/easiroc/easiroc 192.168.10.102 3`　でEASIROCモジュールへのアクセスが可能になる
+```
+$ EASIROC/easiroc/easiroc 192.168.10.102 3
+（略）
+I'm ： 192.168.10.102
+Please select 
+1. Transmit SC
+2. Tranmit Read SC
+3. ASIC Initialize
+4. Transmit Probe
+5. Connection Close
+6. Start DAQ
+7. Debug
+input # ===>
+```
+- 1 → EASIROC測定後でもオシロスコープで波形を見ることができる.
+- 2 → どのチャンネルを出力するか（今回は30chのみなので、関係ないかも）
+- 5 → 接続を切る
+- 6 → 測定開始（）
+```
+Input output data file name : [file name].dat
+Input total # of events =====>
+```
 
-* EASIROC/easiroc/easiroc_UDPcontrol/udp102　をeasiroc起動後に実行することで、印加電圧を設定
-UDP102を実行（102はipアドレスの最後のところ）
+## 印加電圧の設定
+EASIROC/easiroc/easiroc_UDPcontrol/udp102　をeasiroc起動後に実行することで、印加電圧を設定<br>
+UDP102を実行（102はipアドレスの最後のところ）<br>
 ** 1 → HighVoltageの設定（この時打った電圧が全チャンネルに反映される.）
 ** 2 → HiVolのステータス（全チャンネルにどれくらい電圧がかかっているか.）
 ** 3 → 実際にかかっている電圧（下駄含む）
