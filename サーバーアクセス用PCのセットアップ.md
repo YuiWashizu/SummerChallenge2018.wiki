@@ -26,7 +26,9 @@
 > * e3
 > * emacs24-lucid
 > * jove
+
 > Try: sudo apt install <selected package>
 
+などと表示され，どうすべきか教えてくれます。私（山崎)は，[こちらのおすすめ](https://www.yokoweb.net/2018/03/02/windows10-wsl-gcc-install/) に従って，開発ツール (gcc, make など) をインストールしてみました。
 
 # X Window ソフトウェアのインストール
