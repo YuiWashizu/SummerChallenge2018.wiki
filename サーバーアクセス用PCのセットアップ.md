@@ -2,10 +2,19 @@
 
 # Windows Shell for Linux (WSL) のインストール
 
+
 ## Windows の設定
 
 ## Windows ストアからのダウンロードとインストール
 
+[このページを参考にしました。](https://kledgeb.blogspot.com/2018/05/wsl-151-ubuntu-1804ubuntu-1804.html)
+
+インストールするとユーザー名の設定に移行します。
+管理者のパスワードは設定できない？とりあえず sudo コマンドが実行できるようになるそうです。
+
 ## Linux (Ubuntu など) の設定
+
+パッケージのインストールは，apt コマンドを通して行うようです。[参考ページ](http://www.atmarkit.co.jp/ait/articles/1806/15/news048.html)
+
 
 # X Window ソフトウェアのインストール
