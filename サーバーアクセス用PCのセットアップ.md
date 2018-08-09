@@ -19,21 +19,13 @@
 とりあえず実行したいコマンド名がわかっていたら，タイプしてみるとヒントをくれます。たとえば，
 
 > $ emacs
-
 > The program 'emacs' can be found in the following packages:
-
 > * emacs24
-
 > * emacs24-nox
-
 > * e3
-
 > * emacs24-lucid
-
 > * jove
-
 > Try: sudo apt install <selected package>
-
 
 
 # X Window ソフトウェアのインストール
