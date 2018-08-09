@@ -10,7 +10,7 @@
 [このページを参考にしました。](https://kledgeb.blogspot.com/2018/05/wsl-151-ubuntu-1804ubuntu-1804.html)
 
 インストールするとユーザー名の設定に移行します。
-管理者のパスワードは設定できない？とりあえず sudo コマンドが実行できるようになるそうです。
+管理者のパスワードは設定できない？とりあえず sudo コマンドが実行できるようになるそうです。[参考ページ](https://kledgeb.blogspot.com/2016/05/wsl-11-ubuntu.html)
 
 ## Linux (Ubuntu など) の設定
 
