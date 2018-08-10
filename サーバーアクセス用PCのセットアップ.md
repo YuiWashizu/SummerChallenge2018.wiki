@@ -2,6 +2,8 @@
 
 # Windows Shell for Linux (WSL) のインストール
 
+Windows10 には Fall Creator Update (2017年) を適用している必要があります。
+その後は Windows Subsystem for Linux (WSL) を，もし有効でなけば有効にする必要があります。[参考ページ(上のほう)](https://qiita.com/fukuramikake/items/283b817c16725af79a28)
 
 ## Windows の設定
 
