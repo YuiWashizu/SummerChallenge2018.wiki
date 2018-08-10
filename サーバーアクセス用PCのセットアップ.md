@@ -1,5 +1,11 @@
 このページには，サーバーアクセス用に Windows10 マシンをセットアップする方法を書き留めます。
 
+# はじめに
+
+Windows10 から今回データ解析で用いる Linux サーバーにアクセスして，リモートでデータ解析を行うには，ssh でログインし，そこで gcc を用いたコンパイルや，ROOT (データ解析プラットフォーム) を使います。そのとき，ROOT のグラフィックスを表示するために X Window と呼ばれるソフトが必要です。
+
+ssh には Windows 上のソフト putty を用いる手もありますが，ここでは最近はやりの Windows Shell for Linux を使い，X Window サーバー（画面表示ソフト）をインストールして表示させてみましょう。
+
 # Windows Shell for Linux (WSL) のインストール
 
 Windows10 には Fall Creator Update (2017年) を適用している必要があります。
