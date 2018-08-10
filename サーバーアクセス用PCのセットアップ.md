@@ -34,3 +34,35 @@ Windows10 には Fall Creator Update (2017年) を適用している必要があ
 などと表示され，どうすべきか教えてくれます。私（山崎)は，[こちらのおすすめ](https://www.yokoweb.net/2018/03/02/windows10-wsl-gcc-install/) に従って，開発ツール (gcc, make など) をインストールしてみました。
 
 # X Window ソフトウェアのインストール
+
+## VcXsrv のインストール
+
+[https://sourceforge.net/projects/vcxsrv/](https://sourceforge.net/projects/vcxsrv/) からダウンロードしました。
+クリックしてインストールしただけで行けたっぽいです。
+
+## X window 動作の確認
+
+> $ apt install x11-utils x11-apps
+
+として，最低限のアプリケーションを入れました。
+VcXsrv を Windows のスタートメニューから起動し，画面右下の X アイコンにカーソルを合わせると，設定すべきディスプレイ名
+(HOSTNAME:0.0 など) が出てきます。これを WSL のシェル上で設定します。
+
+> $ export DISPLAY=HOSTNAME:0.0
+
+などです。これで xclock など立ち上げてみましょう。
+
+## Linux ホストにログインして root が立ち上がることを確認
+
+まずホストにログインします。DISPLAY 変数がセットされていることを確かめてください。
+
+> $ ssh -Y username@host.IP.Address
+
+ログイン出来たら，そのリモートホストの GUI に使う X server (表示装置) は，お使いの Window マシンに設定されているはずです。そこで例えば
+
+> $ xclock &
+
+> $ root
+
+などやってみましょう。ROOT の根っこの絵が表示されたら成功です。
+
