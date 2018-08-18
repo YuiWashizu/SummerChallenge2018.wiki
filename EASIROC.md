@@ -24,6 +24,7 @@ input # ===>
 |5 | 接続を切る|
 |6 | 測定開始（）|
 
+測定開始をすると, 以下のようになる.
 ```
 Input output data file name : [file name].dat
 Input total # of events =====>
