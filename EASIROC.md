@@ -51,9 +51,20 @@ UDP102を実行（102はipアドレスの最後のところ）<br>
 
 # 測定手順
 以下のようにコマンドを入力することで, 測定ができる. 複数のウィンドウを開いて作業する.
-まず, EASIROCを起動する.（ウィンドウ1）
+## EASIROCモジュールへアクセスする.（ウィンドウ1）
 ```
-EASIROC/easiroc$ ./easiroc 192.168.10.102
+EASIROC/easiroc$ ./easiroc 192.168.10.102$ EASIROC/easiroc/easiroc 192.168.10.102 3
+（略）
+I'm ： 192.168.10.102
+Please select 
+1. Transmit SC
+2. Tranmit Read SC
+3. ASIC Initialize
+4. Transmit Probe
+5. Connection Close
+6. Start DAQ
+7. Debug
+input # ===>
 ```
 別ウィンドウ（ウィンドウ2）で印加電圧を設定する.
 ```
@@ -61,8 +72,23 @@ EASIROC/easiroc$ cd easiroc_UDPcontrol
 EASIROC/easiroc/easiroc_UDPcontrol$ ./udp102
 ```
 次に, 元のウィンドウ（ウィンドウ1）に戻ってコマンド`1`や`2`で電圧を確認.<br>
-それからコマンド`6`で, 測定を開始する.<br>
-<br>
+```
+input ====> 1
+input ====> 2
+```
+
+|コマンド| 動作   |
+|:--------|:--------|
+|1 | EASIROC測定後でもオシロスコープで波形を見ることができる.|
+|2 | どのチャンネルを出力するか（今回は30chのみなので、関係ないかも）|
+|5 | 接続を切る|
+|6 | 測定開始|
+
+それからコマンド`6`で, 測定を開始する.
+```
+Input output data file name : [file name].dat  #ファイル名を決める
+Input total # of events =====>                 #測定するイベント数を決める
+```
 測定が終了したら, 別ウィンドウ（ウィンドウ3）にて
 ```
 $ root
@@ -71,4 +97,5 @@ root[0] .L fullcheck6.C
 root[1] fullcheck6("[filenum].dat")
 root[2] TBrowser tb
 ```
-そうすると,TBrowserが起動するので,その中から[filenum].rootを探してその中の30chに保存されているヒストグラムが測定したヒストグラムになっているはず.
+そうすると,TBrowserが起動するので,その中から[filenum].rootを探してその中の30chに保存されているヒストグラムが測定したヒストグラムになっているはず.<br>
+<br>
