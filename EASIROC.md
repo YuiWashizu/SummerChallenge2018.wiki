@@ -66,12 +66,12 @@ Please select
 7. Debug
 input # ===>
 ```
-別ウィンドウ（ウィンドウ2）で印加電圧を設定する.
+## 別ウィンドウ（ウィンドウ2）で印加電圧を設定する.
 ```
 EASIROC/easiroc$ cd easiroc_UDPcontrol
 EASIROC/easiroc/easiroc_UDPcontrol$ ./udp102
 ```
-次に, 元のウィンドウ（ウィンドウ1）に戻ってコマンド`1`や`2`で電圧を確認.<br>
+## 次に, 元のウィンドウ（ウィンドウ1）に戻ってコマンド`1`や`2`で電圧を確認.<br>
 ```
 input ====> 1
 input ====> 2
@@ -84,12 +84,13 @@ input ====> 2
 |5 | 接続を切る|
 |6 | 測定開始|
 
-それからコマンド`6`で, 測定を開始する.
+## それからコマンド`6`で, 測定を開始する.
 ```
 Input output data file name : [file name].dat  #ファイル名を決める
 Input total # of events =====>                 #測定するイベント数を決める
 ```
-測定が終了したら, 別ウィンドウ（ウィンドウ3）にて
+## 測定結果の確認
+別ウィンドウ（ウィンドウ3）にて
 ```
 $ root
 （rootのロゴが表示される）
@@ -97,5 +98,4 @@ root[0] .L fullcheck6.C
 root[1] fullcheck6("[filenum].dat")
 root[2] TBrowser tb
 ```
-そうすると,TBrowserが起動するので,その中から[filenum].rootを探してその中の30chに保存されているヒストグラムが測定したヒストグラムになっているはず.<br>
-<br>
+そうすると,TBrowserが起動するので,その中から[filenum].rootを探してその中の30chに保存されているプロットが測定結果になっているはず.
