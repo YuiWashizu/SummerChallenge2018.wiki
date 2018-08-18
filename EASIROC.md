@@ -30,7 +30,11 @@ Input total # of events =====>
 ```
 
 # 印加電圧の設定
-`EASIROC/easiroc/easiroc_UDPcontrol/udp102`をeasiroc起動後に実行することで、印加電圧を設定<br>
+```
+$ cd EASIROC/easiroc/easiroc_UDPcontrol
+$ ./udp102
+```
+をeasiroc起動後に実行することで、印加電圧を設定<br>
 UDP102を実行（102はipアドレスの最後のところ）<br>
 
 |file name| setup   |
