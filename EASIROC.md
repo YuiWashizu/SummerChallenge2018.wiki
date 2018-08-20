@@ -71,7 +71,10 @@ input # ===>
 EASIROC/easiroc$ cd easiroc_UDPcontrol
 EASIROC/easiroc/easiroc_UDPcontrol$ ./udp102
 ```
-## 次に, 元のウィンドウ（ウィンドウ1）に戻ってコマンド`1`や`2`で電圧を確認.<br>
+
+## ウィンドウ2でコマンド`2`を打つことで電圧の確認をする.
+
+## 次に, 元のウィンドウ（ウィンドウ1）に戻ってコマンド`1`や`2`で確認.<br>
 ```
 input ====> 1
 input ====> 2
