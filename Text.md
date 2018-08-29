@@ -1,0 +1,1 @@
+![](https://github.com/YuiWashizu/SummerChallenge2018/blob/master/20180702_SummerChallenge2018.pdf)
