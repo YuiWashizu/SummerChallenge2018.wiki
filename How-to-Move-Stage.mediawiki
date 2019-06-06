@@ -5,8 +5,7 @@ pyserialを用いて可動ステージを動かす。<br>
 * 可動ステージを動かすために、必要なソフトウエア
 ** pip（python2の場合：python2-pip.noarch、python3の場合：python34-pip.noarch）
 ** pyserial
-** minicom
-** screen
+** mini-com
 
 * ソフトウエア検索：<code>$ yum search [ソフトウエア名] </code>
 
@@ -68,7 +67,7 @@ $ sudo chmod 666 /dev/[シリアルポート番号]
 
 ==stage.pyを使ったシリアル通信<br>==
 基本的な使い方<br>
-<code>$ python3 stage.py [コマンド] </code> <br>
+<code>$ python stage.py [コマンド] </code> <br>
 <code>$ ./stage.py [コマンド] </code>
 で通信可能。
 
@@ -122,5 +121,4 @@ $ sudo chmod 666 /dev/[シリアルポート番号]
 * 複数送った場合、コマンド一覧の上から順に優先順位がついており、優先順位が最も高いものの動作を行う
 <code>$ ./stage.py -ml 1000 -mr 20000 -s -o +</code>
 とコマンドを送っても、<code>-o</code>のみが認識される
-
 
